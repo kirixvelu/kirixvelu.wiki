@@ -1,4 +1,4 @@
-# Welcome to the kirixvelu wiki!
+# Welcome to the kiri's wiki!
 
 The public profile is generated using README.md using Markdown format.
 
