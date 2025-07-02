@@ -2,4 +2,6 @@
 
 The public profile is generated using README file using Markdown format.
 
+Please navigate to discussions for more options.
+
 
