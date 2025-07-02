@@ -2,6 +2,6 @@
 
 The public profile is generated using README file using Markdown format.
 
-Please navigate to discussions for more options and interactions.
+Please navigate to [discussions](https://github.com/kirixvelu/kirixvelu/discussions) for more options and interactions.
 
 
